@@ -1,0 +1,31 @@
+{
+  "name": "aiconnect-support-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small support chat starter built on TensorPass AI Connect, with connection states, one read-only tool and clear error handling.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.30",
+    "@tensorpass/aiconnect-react": "0.1.30",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.6"
+  }
+}

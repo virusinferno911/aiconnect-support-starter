@@ -1,0 +1,201 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #1c1b18;
+  background: #f7f5ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  display: grid;
+  gap: 20px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 72px;
+}
+
+header h1 {
+  margin: 4px 0 8px;
+  font-size: clamp(28px, 4vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #6b6558;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.muted {
+  margin: 0;
+  color: #6b6558;
+}
+
+.note {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid #e4dfd2;
+  border-radius: 10px;
+  background: #fbfaf6;
+  color: #4d483f;
+  font-size: 14px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.92em;
+}
+
+.card {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid #e4dfd2;
+  border-radius: 14px;
+  background: #fffdf8;
+  box-shadow: 0 1px 2px rgb(28 27 24 / 4%);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #ece7db;
+  color: #4d483f;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-connected {
+  background: #dff1e2;
+  color: #1f5b2c;
+}
+
+.badge-error {
+  background: #f8dfdc;
+  color: #8a2a20;
+}
+
+.turns {
+  display: grid;
+  gap: 12px;
+}
+
+.turn {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f7f5ef;
+}
+
+.turn p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.question {
+  color: #4d483f;
+}
+
+.tools {
+  color: #6b6558;
+  font-size: 13px;
+}
+
+.answer:empty {
+  display: none;
+}
+
+.alert {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #e9b7b1;
+  border-radius: 10px;
+  background: #fdf1ef;
+  color: #7c241b;
+}
+
+.alert p {
+  margin: 0;
+}
+
+details {
+  font-size: 13px;
+}
+
+details p {
+  margin: 6px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.composer {
+  display: flex;
+  gap: 8px;
+}
+
+.composer input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #d7d1c2;
+  border-radius: 10px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.composer button,
+.link-button {
+  border: 0;
+  border-radius: 10px;
+  background: #1c1b18;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 14px;
+}
+
+.composer button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.link-button {
+  padding: 0;
+  background: none;
+  color: #4d483f;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.composer input:focus-visible,
+.composer button:focus-visible,
+.link-button:focus-visible {
+  outline: 2px solid #3b6fd8;
+  outline-offset: 2px;
+}
